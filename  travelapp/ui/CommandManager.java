@@ -1,6 +1,8 @@
-package travelapp.ui;
+package ui;
 
-import travelapp.ui.commands.*;
+
+import ui.commands.*;
+
 import java.util.*;
 
 public class CommandManager {

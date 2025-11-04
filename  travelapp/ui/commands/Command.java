@@ -1,4 +1,4 @@
-package travelapp.ui.commands;
+package ui.commands;
 
 // Базовий інтерфейс для всіх команд
 public interface Command {

@@ -1,4 +1,4 @@
-package travelapp.ui;
+package ui;
 
 import java.util.Scanner;
 

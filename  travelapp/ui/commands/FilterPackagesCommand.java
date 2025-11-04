@@ -1,4 +1,4 @@
-package travelapp.ui.commands;
+package ui.commands;
 
 public class FilterPackagesCommand implements Command {
     @Override

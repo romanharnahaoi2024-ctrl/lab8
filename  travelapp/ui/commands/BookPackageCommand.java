@@ -1,4 +1,4 @@
-package travelapp.ui.commands;
+package ui.commands;
 
 public class BookPackageCommand implements Command {
     @Override
