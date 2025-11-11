@@ -1,7 +1,6 @@
 package ui.commands;
 
-// Базовий інтерфейс для всіх команд
 public interface Command {
+    String getName();
     void execute();
-    String getName(); // для виведення назви команди у меню
 }

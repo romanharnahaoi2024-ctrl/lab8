@@ -1,10 +1,16 @@
 package ui;
 
+import service.PackageService;
 import java.util.Scanner;
 
 public class ConsoleMenu {
-    private final CommandManager manager = new CommandManager();
+    private final CommandManager manager;
     private final Scanner scanner = new Scanner(System.in);
+
+    // ✅ конструктор із параметром PackageService
+    public ConsoleMenu(PackageService service) {
+        this.manager = new CommandManager(service);
+    }
 
     public void run() {
         while (true) {
